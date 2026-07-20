@@ -1,0 +1,58 @@
+====================================================================
+          CLOUDEXIFY PROJECT 2: CUSTOMER SEGMENTATION REPORT
+====================================================================
+Date: July 20, 2026
+Project Type: Unsupervised Machine Learning (K-Means Clustering)
+Objective: Segment customer profiles using RFM analysis for targeted marketing.
+
+--------------------------------------------------------------------
+1. PROJECT OVERVIEW & METRICS SUMMARY
+--------------------------------------------------------------------
+Total Customers Analyzed: 98
+Optimal Clusters (K): 3 (Identified via Elbow Method evaluation)
+
+--------------------------------------------------------------------
+2. SEGMENT DISTRIBUTION & COHORT SIZES
+--------------------------------------------------------------------
+High-Value Customers: 58 (59.2%)
+Mid-Value Customers:  17 (17.3%)
+Low-Value Customers:  23 (23.5%)
+
+--------------------------------------------------------------------
+3. SEGMENT PROFILES (METRIC AVERAGES)
+--------------------------------------------------------------------
+Below are the mathematical averages for Recency (days since last purchase), 
+Frequency (total order counts), and Monetary (total revenue in Rs.) across 
+each specific cohort:
+
+             Recency  Frequency  Monetary
+SegmentName                              
+High-Value     23.57       4.45  20789.52
+Mid-Value      88.24       2.71  12428.47
+Low-Value      14.87       8.52  49174.81
+
+--------------------------------------------------------------------
+4. STRATEGIC MARKETING ACTION ITEMS
+--------------------------------------------------------------------
+* HIGH-VALUE COHORT
+  - Characteristics: Exceptional transactional values, low recency delay.
+  - Action Plan: VIP loyalty enrollment, early access to premium inventory, and high-tier personal account services.
+
+* MID-VALUE COHORT
+  - Characteristics: Balanced baseline parameters with high growth potential.
+  - Action Plan: Tailored cross-selling initiatives, milestones threshold discounts, and interactive loyalty points activation.
+
+* LOW-VALUE COHORT
+  - Characteristics: High dormancy values, sluggish purchase intervals.
+  - Action Plan: Automated win-back campaigns, highly targeted discount triggers, and product engagement check-ins.
+
+--------------------------------------------------------------------
+5. ARCHITECTURAL DETAILS & REPRODUCIBILITY
+--------------------------------------------------------------------
+* Preprocessing: StandardScaler pipeline normalization applied over log features.
+* Algorithmic Controls: KMeans engine initialized with n_clusters=3, random_state=42.
+* Core Visual Scale: Compiled inside a uniform 3D coordinate space framework.
+
+====================================================================
+                            END OF REPORT
+====================================================================
